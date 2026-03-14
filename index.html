@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Full-screen gesture interactive sand painting (Pinch to Drop Sand)</title>
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+  <script src="https://unpkg.com/ml5@1/dist/ml5.min.js"></script>
+  
+  <style>
+    /* Core settings for full-screen style */
+    body {
+      margin: 0;
+      padding: 0;
+      overflow: hidden; /* Hide the web page scrollbar to prevent white edges from appearing */
+      background-color: #000; 
+      color: white;
+      font-family: sans-serif;
+    }
+    
+    canvas {
+      display: block; /* Remove the default bottom few pixels of whitespace from HTML5 Canvas */
+    }
+    
+    /* The style of the loading prompt text in the center of the screen */
+    #loading {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%); /* Ensure absolute centering */
+      font-size: 1.2rem;
+      font-weight: bold;
+      z-index: 10; /* Ensure that the text is displayed on the top layer */
+    }
+  </style>
+</head>
+<body>
+
+  <div id="loading">Loading...</div>
+
+  <script src="sketch.js"></script>
+  
+</body>
+</html>
